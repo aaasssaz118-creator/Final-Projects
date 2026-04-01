@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Portfolio | Models</title>
+  <meta name="description" content="Explore BMW performance sedans, electric SUVs, and flagship coupe models.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem("bmw-theme") || "dark";
+    } catch (error) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="models">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BMW portfolio home">
+        <span class="brand-mark">BMW</span>
+        <span class="brand-copy">Portfolio Experience</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <span class="theme-toggle-dot"></span>
+          <span class="theme-toggle-label">Dark Mode</span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero-models reveal">
+        <p class="eyebrow">Model Portfolio</p>
+        <h1>From executive sedans to electric performance icons.</h1>
+        <p class="lead">
+          BMW offers a lineup shaped by versatility, dynamics, and unmistakable road presence.
+        </p>
+      </section>
+
+      <section class="card-grid models-grid">
+        <article
+          class="model-card reveal is-selected"
+          tabindex="0"
+          role="button"
+          aria-pressed="true"
+          aria-controls="model-details"
+          data-model-name="BMW M3 Competition"
+          data-model-category="Sports Sedan"
+          data-model-summary="Track-bred engineering wrapped in an everyday four-door silhouette."
+          data-model-description="The BMW M3 Competition blends daily usability with serious motorsport character. Its aggressive chassis setup, fast-shifting transmission, and rear-biased performance feel make it a car that stays comfortable on city streets while still feeling alive on a demanding road."
+          data-model-highlight-one-label="Driving Feel"
+          data-model-highlight-one-value="Sharp steering, strong grip, and an instantly responsive powertrain."
+          data-model-highlight-two-label="Design"
+          data-model-highlight-two-value="Wide stance, athletic proportions, and unmistakable M detailing."
+          data-model-highlight-three-label="Best For"
+          data-model-highlight-three-value="Drivers who want race-track attitude in a practical sedan."
+        >
+          <img
+            class="model-image"
+            src="https://bmw.scene7.com/is/image/BMW/25_M3CS_MYU_RaceTrack_FMA_Web_v034?fmt=webp&qlt=80&wid=1400"
+            alt="BMW M3 Competition on track"
+            loading="eager"
+          >
+          <span class="model-tag">Sports Sedan</span>
+          <h2>BMW M3 Competition</h2>
+          <p>Track-bred engineering wrapped in an everyday four-door silhouette.</p>
+          <span class="model-card-hint">Click for details</span>
+        </article>
+
+        <article
+          class="model-card reveal delay-1"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+          aria-controls="model-details"
+          data-model-name="BMW 7 Series"
+          data-model-category="Luxury Sedan"
+          data-model-summary="Flagship comfort, executive craftsmanship, and refined technology."
+          data-model-description="The BMW 7 Series is built for long-distance comfort and first-class presence. Inside, the cabin focuses on premium materials, advanced displays, and a relaxed ride quality that makes every trip feel calm, quiet, and sophisticated."
+          data-model-highlight-one-label="Cabin Mood"
+          data-model-highlight-one-value="Executive-level comfort with modern digital luxury."
+          data-model-highlight-two-label="Road Presence"
+          data-model-highlight-two-value="A confident silhouette designed to feel elegant and powerful."
+          data-model-highlight-three-label="Best For"
+          data-model-highlight-three-value="Drivers who prioritize refinement, comfort, and flagship prestige."
+        >
+          <img
+            class="model-image"
+            src="https://bmw.scene7.com/is/image/BMW/BMW_GKL_25_7Series_GR54273-R2-4k-Expanded?hei=1366&wid=2560"
+            alt="BMW 7 Series on the road"
+            loading="lazy"
+          >
+          <span class="model-tag">Luxury Sedan</span>
+          <h2>BMW 7 Series</h2>
+          <p>Flagship comfort, executive craftsmanship, and refined technology.</p>
+          <span class="model-card-hint">Click for details</span>
+        </article>
+
+        <article
+          class="model-card reveal delay-2"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+          aria-controls="model-details"
+          data-model-name="BMW iX"
+          data-model-category="Electric SUV"
+          data-model-summary="Bold electric design with a lounge-inspired interior and advanced digital systems."
+          data-model-description="The BMW iX pushes the brand into a more futuristic space with a clean electric platform, a spacious interior, and a technology-focused dashboard. It feels more like a mobile lounge than a traditional SUV, while still keeping the confident character expected from BMW."
+          data-model-highlight-one-label="Powertrain"
+          data-model-highlight-one-value="Fully electric driving with smooth, immediate acceleration."
+          data-model-highlight-two-label="Interior"
+          data-model-highlight-two-value="Open, airy cabin design with a calm premium atmosphere."
+          data-model-highlight-three-label="Best For"
+          data-model-highlight-three-value="Drivers moving toward luxury EV ownership without losing brand identity."
+        >
+          <img
+            class="model-image"
+            src="https://bmw.scene7.com/is/image/BMW/BMW-MY26-iX-iXxDrive60-i20_bev_stage_mob_fb-retouched-EXPANDED-2?hei=1966&wid=2560"
+            alt="BMW iX electric SUV parked in front of a modern home"
+            loading="lazy"
+          >
+          <span class="model-tag">Electric SUV</span>
+          <h2>BMW iX</h2>
+          <p>Bold electric design with a lounge-inspired interior and advanced digital systems.</p>
+          <span class="model-card-hint">Click for details</span>
+        </article>
+
+        <article
+          class="model-card reveal"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+          aria-controls="model-details"
+          data-model-name="BMW 8 Series"
+          data-model-category="Gran Coupe"
+          data-model-summary="Long-distance grand touring with a dramatic, sculpted profile."
+          data-model-description="The BMW 8 Series is designed for drivers who want visual drama and smooth grand-touring confidence. Its low roofline, sweeping bodywork, and premium cabin create a sense of occasion, while the overall experience stays focused on power, elegance, and distance-ready comfort."
+          data-model-highlight-one-label="Character"
+          data-model-highlight-one-value="A balance of sporty energy and premium touring refinement."
+          data-model-highlight-two-label="Style"
+          data-model-highlight-two-value="Low, sculpted proportions that stand out immediately."
+          data-model-highlight-three-label="Best For"
+          data-model-highlight-three-value="Drivers who want a dramatic luxury coupe for long, confident journeys."
+        >
+          <img
+            class="model-image"
+            src="https://www.bmwusa.com/content/dam/bmw/marketUS/common/vehicles/2023/my24/8-series/8-series-overview/mobile/BMW-MY24-8Series-ModelsPage-Hero-Mobile.jpg.asset.1691598561092.jpg"
+            alt="BMW 8 Series lineup in a scenic desert landscape"
+            loading="lazy"
+          >
+          <span class="model-tag">Gran Coupe</span>
+          <h2>BMW 8 Series</h2>
+          <p>Long-distance grand touring with a dramatic, sculpted profile.</p>
+          <span class="model-card-hint">Click for details</span>
+        </article>
+      </section>
+
+      <section class="model-details reveal" id="model-details" aria-live="polite">
+        <div class="model-details-header">
+          <p class="eyebrow">Selected Model</p>
+          <h2 id="model-details-title">BMW M3 Competition</h2>
+          <p class="lead" id="model-details-summary">
+            Track-bred engineering wrapped in an everyday four-door silhouette.
+          </p>
+        </div>
+
+        <div class="model-details-copy">
+          <p id="model-details-description">
+            The BMW M3 Competition blends daily usability with serious motorsport character.
+            Its aggressive chassis setup, fast-shifting transmission, and rear-biased performance
+            feel make it a car that stays comfortable on city streets while still feeling alive
+            on a demanding road.
+          </p>
+
+          <div class="model-specs">
+            <article class="model-spec">
+              <span class="model-spec-label" id="model-highlight-one-label">Driving Feel</span>
+              <p id="model-highlight-one-value">Sharp steering, strong grip, and an instantly responsive powertrain.</p>
+            </article>
+
+            <article class="model-spec">
+              <span class="model-spec-label" id="model-highlight-two-label">Design</span>
+              <p id="model-highlight-two-value">Wide stance, athletic proportions, and unmistakable M detailing.</p>
+            </article>
+
+            <article class="model-spec">
+              <span class="model-spec-label" id="model-highlight-three-label">Best For</span>
+              <p id="model-highlight-three-value">Drivers who want race-track attitude in a practical sedan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Browse more of the BMW story through the navbar above.</p>
+      <a href="innovation.html">Next: Innovation</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

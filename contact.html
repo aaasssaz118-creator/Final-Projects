@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Portfolio | Contact</title>
+  <meta name="description" content="Contact page for the BMW portfolio concept with responsive navigation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem("bmw-theme") || "dark";
+    } catch (error) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BMW portfolio home">
+        <span class="brand-mark">BMW</span>
+        <span class="brand-copy">Portfolio Experience</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <span class="theme-toggle-dot"></span>
+          <span class="theme-toggle-label">Dark Mode</span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Contact</p>
+        <h1>Start a premium brand conversation.</h1>
+        <p class="lead">
+          Use this page as a polished closing touch for inquiries, partnerships, or showroom-style presentation details.
+        </p>
+      </section>
+
+      <section class="contact-layout">
+        <article class="feature-card reveal">
+          <h2>Let the portfolio close with confidence</h2>
+          <p>This contact section now feels more complete, with clearer messaging and client-side validation that guides visitors before they send an inquiry.</p>
+          <p>Response time: within 24 hours for project and brand presentation requests.</p>
+          <p>Email: hello@bmw-portfolio.example</p>
+          <p>Phone: +49 89 0000 0000</p>
+        </article>
+
+        <form class="contact-form reveal delay-1" id="contact-form" novalidate>
+          <p class="form-intro">Tell us a little about your idea and we will prepare a premium follow-up.</p>
+
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required aria-describedby="name-error">
+          <p class="form-error" id="name-error" aria-live="polite"></p>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required aria-describedby="email-error">
+          <p class="form-error" id="email-error" aria-live="polite"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project" required aria-describedby="message-error"></textarea>
+          <p class="form-error" id="message-error" aria-live="polite"></p>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <button class="button button-primary" type="submit">Send Inquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>BMW portfolio concept created as a multi-page website.</p>
+      <a href="index.html">Back to Home</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

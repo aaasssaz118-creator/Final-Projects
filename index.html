@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Portfolio | Precision in Motion</title>
+  <meta name="description" content="A multi-page BMW-inspired portfolio showcasing design, innovation, and performance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem("bmw-theme") || "dark";
+    } catch (error) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BMW portfolio home">
+        <span class="brand-mark">BMW</span>
+        <span class="brand-copy">Portfolio Experience</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <span class="theme-toggle-dot"></span>
+          <span class="theme-toggle-label">Dark Mode</span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Ultimate Driving Machine</p>
+          <h1>BMW portfolio built around power, elegance, and future mobility.</h1>
+          <p class="lead">
+            Discover a modern brand presentation with bold visuals, premium storytelling,
+            and easy navigation between every page through the shared navbar.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="models.html">Explore Models</a>
+            <a class="button button-secondary" href="innovation.html">See Innovation</a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal delay-1">
+          <article class="hero-image-card">
+            <img
+              src="https://bmw.scene7.com/is/image/BMW/25_M3CS_MYU_RaceTrack_FMA_Web_v034?fmt=webp&qlt=80&wid=1400"
+              alt="BMW M3 Competition on a race track"
+              loading="eager"
+            >
+            <div class="hero-image-copy">
+              <span>Featured Machine</span>
+              <strong>BMW M3 Competition</strong>
+            </div>
+          </article>
+
+          <div class="stat-card">
+            <span>Performance DNA</span>
+            <strong>1916</strong>
+            <p>More than a century of engineering ambition.</p>
+          </div>
+          <div class="stat-card">
+            <span>Electric Direction</span>
+            <strong>Neue Klasse</strong>
+            <p>BMW's vision for the next generation of premium mobility.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-gallery">
+        <article class="showcase-card reveal">
+          <img
+            class="showcase-image"
+            src="https://bmw.scene7.com/is/image/BMW/BMW_GKL_25_7Series_GR54273-R2-4k-Expanded?hei=1366&wid=2560"
+            alt="BMW 7 Series driving on a forest road"
+            loading="lazy"
+          >
+          <div class="showcase-copy">
+            <p class="eyebrow">Executive Presence</p>
+            <h3>7 Series elegance with flagship attitude.</h3>
+          </div>
+        </article>
+
+        <article class="showcase-card reveal delay-1">
+          <img
+            class="showcase-image"
+            src="https://bmw.scene7.com/is/image/BMW/BMW-MY26-iX-iXxDrive60-i20_bev_stage_mob_fb-retouched-EXPANDED-2?hei=1966&wid=2560"
+            alt="BMW iX parked in front of a modern house"
+            loading="lazy"
+          >
+          <div class="showcase-copy">
+            <p class="eyebrow">Electric Future</p>
+            <h3>The iX brings BMW luxury into the EV era.</h3>
+          </div>
+        </article>
+
+        <article class="showcase-card reveal delay-2">
+          <img
+            class="showcase-image"
+            src="https://www.bmwusa.com/content/dam/bmw/marketUS/common/vehicles/2023/my24/8-series/8-series-overview/mobile/BMW-MY24-8Series-ModelsPage-Hero-Mobile.jpg.asset.1691598561092.jpg"
+            alt="BMW 8 Series lineup in a desert setting"
+            loading="lazy"
+          >
+          <div class="showcase-copy">
+            <p class="eyebrow">Grand Touring</p>
+            <h3>The 8 Series lineup mixes drama with distance-ready luxury.</h3>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-grid">
+        <article class="feature-card reveal">
+          <p class="eyebrow">Brand Focus</p>
+          <h2>Crafted to feel premium on every screen.</h2>
+          <p>
+            The layout uses cinematic spacing, metallic tones, and energetic blue accents
+            inspired by BMW M branding.
+          </p>
+        </article>
+
+        <article class="feature-card reveal delay-1">
+          <p class="eyebrow">Navigation</p>
+          <h2>Move between pages with one clear navbar.</h2>
+          <p>
+            Every page shares the same responsive navigation so visitors can jump between
+            Home, Models, Innovation, Heritage, and Contact without losing context.
+          </p>
+        </article>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Core Pillars</p>
+          <h2>What defines the BMW identity</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="info-card reveal">
+            <h3>Performance</h3>
+            <p>Balanced powertrains, sharp handling, and confidence at speed.</p>
+          </article>
+          <article class="info-card reveal delay-1">
+            <h3>Luxury</h3>
+            <p>Driver-centered interiors designed with comfort and precision in mind.</p>
+          </article>
+          <article class="info-card reveal delay-2">
+            <h3>Innovation</h3>
+            <p>Digital interfaces, electrification, and advanced driving assistance.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>BMW portfolio concept with multi-page navigation.</p>
+      <a href="contact.html">Start a conversation</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

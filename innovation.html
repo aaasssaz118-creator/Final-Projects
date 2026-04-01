@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Portfolio | Innovation</title>
+  <meta name="description" content="Discover BMW innovation across electrification, digital experience, and engineering.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem("bmw-theme") || "dark";
+    } catch (error) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="innovation">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BMW portfolio home">
+        <span class="brand-mark">BMW</span>
+        <span class="brand-copy">Portfolio Experience</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <span class="theme-toggle-dot"></span>
+          <span class="theme-toggle-label">Dark Mode</span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">BMW Innovation</p>
+        <h1>Engineering tomorrow without losing the thrill of driving.</h1>
+        <p class="lead">
+          This page highlights BMW's movement into electrification, software-led cabins,
+          and sustainable premium production.
+        </p>
+      </section>
+
+      <section class="timeline">
+        <article class="timeline-card reveal">
+          <span>01</span>
+          <h2>Electrified Mobility</h2>
+          <p>BMW expands fully electric and plug-in hybrid solutions across multiple vehicle classes.</p>
+        </article>
+        <article class="timeline-card reveal delay-1">
+          <span>02</span>
+          <h2>Connected Experience</h2>
+          <p>Intelligent digital dashboards and personalized driver experiences keep the cabin future-ready.</p>
+        </article>
+        <article class="timeline-card reveal delay-2">
+          <span>03</span>
+          <h2>Sustainable Design</h2>
+          <p>Material choices and production strategies are shaped around efficiency and long-term responsibility.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Every page stays connected through the same navigation system.</p>
+      <a href="heritage.html">Next: Heritage</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
